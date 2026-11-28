@@ -1,0 +1,84 @@
+/* HORVEX Logo Styling */
+.horvex-logo-root {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  text-decoration: none;
+  user-select: none;
+  transition: opacity var(--transition-fast);
+}
+
+.horvex-logo-root:hover {
+  opacity: 0.92;
+}
+
+.logo-emblem-svg {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.horvex-logo-root:hover .logo-emblem-svg {
+  transform: rotate(45deg);
+}
+
+.logo-text-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.logo-brand-name {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--color-offwhite);
+  line-height: 1;
+  transition: color var(--transition-fast);
+}
+
+.horvex-logo-root:hover .logo-brand-name {
+  color: var(--color-gold);
+}
+
+.logo-brand-sub {
+  font-family: var(--font-sans);
+  font-size: 0.52rem;
+  letter-spacing: 0.32em;
+  color: var(--color-gold);
+  margin-top: 3px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Sizing Modifiers */
+.horvex-logo-root.small .logo-emblem-svg {
+  width: 26px;
+  height: 26px;
+}
+.horvex-logo-root.small .logo-brand-name {
+  font-size: 1.35rem;
+}
+.horvex-logo-root.small .logo-brand-sub {
+  font-size: 0.45rem;
+}
+
+.horvex-logo-root.large .logo-emblem-svg {
+  width: 44px;
+  height: 44px;
+}
+.horvex-logo-root.large .logo-brand-name {
+  font-size: 2.3rem;
+}
+.horvex-logo-root.large .logo-brand-sub {
+  font-size: 0.6rem;
+}
+
+.horvex-logo-custom-img {
+  max-height: 40px;
+  width: auto;
+  display: block;
+}

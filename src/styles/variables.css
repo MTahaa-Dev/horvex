@@ -1,0 +1,52 @@
+/* HORVEX Editorial Luxury Design System */
+:root {
+  /* Color Palette */
+  --color-black: #080808;
+  --color-black-pure: #000000;
+  --color-charcoal-dark: #0E0E0E;
+  --color-charcoal: #151515;
+  --color-charcoal-light: #202020;
+  --color-charcoal-card: #181818;
+  
+  /* Champagne Gold Accents */
+  --color-gold: #C5A880;
+  --color-gold-light: #E2CFB4;
+  --color-gold-bright: #D8B788;
+  --color-gold-dark: #8F7249;
+  --color-gold-muted: rgba(197, 168, 128, 0.18);
+  --color-gold-glow: rgba(197, 168, 128, 0.28);
+
+  /* High-Contrast Off-White & Greys for Superior Readability */
+  --color-offwhite: #FAF9F6;
+  --color-offwhite-muted: #E8E5DC;
+  --color-grey-dark: #2A2A2A;
+  --color-grey-mid: #A09C94;
+  --color-grey-light: #D4D0C6;
+
+  /* Borders */
+  --border-subtle: 1px solid rgba(255, 255, 255, 0.1);
+  --border-gold: 1px solid rgba(197, 168, 128, 0.4);
+  --border-gold-strong: 1px solid rgba(197, 168, 128, 0.85);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Didot', 'Bodoni MT', Georgia, serif;
+  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --shadow-hover: 0 20px 45px rgba(0, 0, 0, 0.85), 0 0 25px rgba(197, 168, 128, 0.15);
+  --shadow-gold: 0 0 25px rgba(197, 168, 128, 0.35);
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-3d: 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+
+  /* Layout */
+  --container-max-width: 1360px;
+  --navbar-height: 85px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+}

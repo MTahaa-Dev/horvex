@@ -1,0 +1,57 @@
+/* Product Grid Styling */
+.product-grid-root {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem 1.75rem;
+}
+
+.product-grid-empty {
+  text-align: center;
+  padding: 5rem 2rem;
+  background-color: var(--color-charcoal);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-icon-wrap {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(197, 168, 128, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  margin-bottom: 1.5rem;
+}
+
+.empty-title {
+  font-size: 1.8rem;
+  color: var(--color-offwhite);
+  margin-bottom: 0.75rem;
+}
+
+.empty-desc {
+  font-size: 0.88rem;
+  color: var(--color-grey-mid);
+  max-width: 440px;
+  margin-bottom: 1.75rem;
+  line-height: 1.6;
+}
+
+/* Responsive Grid */
+@media (max-width: 1200px) {
+  .product-grid-root {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .product-grid-root {
+    grid-template-columns: 1fr;
+  }
+}
